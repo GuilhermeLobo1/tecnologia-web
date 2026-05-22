@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <section>
+        <h1>Vôce esta na pagina de contato.</h1>
+        <form style="width: 100%; max-width: 2160px; margin: 0 auto;">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                Nome Completo: <input type="text" placeholder="Ex: Walter White" /><br />
+                E-mail: <input type="email" placeholder="seu@gmail.com" /><br />
+                Telefome: <input type="number" placeholder="(88) 9999-9999" /><br />
+            </fieldset>
+
+            </div>
+            <fieldset>
+                <legend>Mensagem</legend>
+                <label for="Assunto">Assunto:</label>
+                <select id="Assunto" name="Assunto" required>
+                    <option value="" disabled selected hidden>Selecione o assunto</option>
+                    <option value="Suporte">Suporte</option>
+                    <option value="Reclamação">Reclamação</option>
+                    <option value="Dúvida">Dúvida</option>
+                </select>
+                <br><label for="mensagem">Sua Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" rows="5" cols="33" placeholder="Digite sua mensagem aqui..."
+                    style="width: 100%; margin-top: 10px; border-radius: 5px;"></textarea>
+                <br><br>
+                <p>Como prefere ser contactado?</p>
+                <input type="checkbox" id="email" name="email" value="email">
+                <label for="email">E-mail</label>
+                <input type="checkbox" id="telefone" name="telefone" value="number">
+                <label for="telefone">Telefone</label>
+                <input type="checkbox" id=whatsapp" name="whatsapp" value="number">
+                <label for="whatsapp">WhatsApp</label>
+                <p>Você é:</p>
+                <input type="radio" id="aluno" name="perfil" value="aluno" checked>
+                <label for="aluno">Aluno</label>
+                <input type="radio" id="responsável" name="perfil" value="Responsável">
+                <label for="responsável">Responsável</label>
+                <input type="radio" id="comunidade externa" name="perfil" value="Comunidade Externa">
+                <label for="comunidade externa">Comunidade Externa</label>
+            </fieldset>
+            <button type="reset">Limpar campos</button>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    <footer>
+        <p>Desenvolvido por <strong>Guilherme.</strong></p>
+        <small>2026 IFCE Campus Boa Viagem - Todos os direitos reservados.</small>
+    </footer>
+</body>
+
+</html>
